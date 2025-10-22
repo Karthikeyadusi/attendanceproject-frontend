@@ -3,7 +3,7 @@
 import axios from 'axios';
 
 // Base URL for the Express backend (Update this if your backend uses a different port)
-const API_URL = 'https://attendanceproject-backend-2crn.onrender.com/api/';
+const API_URL = 'https://attendanceproject-backend-2crn.onrender.com/api';
 
 // --- SUBJECTS & ATTENDANCE ---
 
